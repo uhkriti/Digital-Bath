@@ -1,0 +1,7 @@
+{
+  "name": "Digital Bath",
+  "description": "A meditative drawing space where your breath controls the brush. Deep breaths create expansive strokes, while shallow breaths result in delicate lines.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
